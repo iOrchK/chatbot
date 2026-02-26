@@ -1,0 +1,101 @@
+transaction_id,transaction_date,product_id,product_description,unit_price,quantity,total_order_size,customer_id,customer_name
+1,2025-05-06,102,Mechanical Keyboard,89.5,1,89.5,5,Vertex Industries
+2,2025-12-13,104,27-inch Monitor,229.99,2,459.98,2,InnovaCorp
+3,2025-08-05,109,Gaming Chair,299.99,1,299.99,10,Prime Wholesale
+4,2025-04-22,101,Wireless Mouse,25.99,1,25.99,2,InnovaCorp
+5,2025-01-14,104,27-inch Monitor,229.99,5,1149.95,10,Prime Wholesale
+6,2025-08-03,109,Gaming Chair,299.99,2,599.98,9,Skyline Ventures
+7,2025-05-23,104,27-inch Monitor,229.99,4,919.96,10,Prime Wholesale
+8,2025-06-24,101,Wireless Mouse,25.99,2,51.98,7,Alpha Systems
+9,2025-06-22,105,Laptop Stand,39.99,2,79.98,4,Quantum Retailers
+10,2025-02-19,102,Mechanical Keyboard,89.5,1,89.5,7,Alpha Systems
+11,2025-05-16,106,Noise Cancelling Headphones,199.99,3,599.97,10,Prime Wholesale
+12,2025-03-05,101,Wireless Mouse,25.99,4,103.96,9,Skyline Ventures
+13,2025-05-31,107,Webcam HD,79.99,1,79.99,9,Skyline Ventures
+14,2025-04-09,110,Smartphone Stand,19.99,3,59.97,10,Prime Wholesale
+15,2025-05-29,102,Mechanical Keyboard,89.5,1,89.5,4,Quantum Retailers
+16,2025-07-14,102,Mechanical Keyboard,89.5,2,179.0,2,InnovaCorp
+17,2025-03-25,105,Laptop Stand,39.99,4,159.96,6,NextGen Traders
+18,2025-12-10,106,Noise Cancelling Headphones,199.99,3,599.97,4,Quantum Retailers
+19,2025-11-22,105,Laptop Stand,39.99,1,39.99,10,Prime Wholesale
+20,2025-03-25,103,USB-C Hub,45.0,5,225.0,4,Quantum Retailers
+21,2025-11-24,108,Portable SSD 1TB,129.99,4,519.96,5,Vertex Industries
+22,2025-01-29,109,Gaming Chair,299.99,2,599.98,6,NextGen Traders
+23,2025-07-25,104,27-inch Monitor,229.99,1,229.99,6,NextGen Traders
+24,2025-10-18,105,Laptop Stand,39.99,1,39.99,4,Quantum Retailers
+25,2025-07-22,106,Noise Cancelling Headphones,199.99,2,399.98,8,OmniMarket Co
+26,2025-03-13,108,Portable SSD 1TB,129.99,2,259.98,5,Vertex Industries
+27,2025-05-15,104,27-inch Monitor,229.99,5,1149.95,9,Skyline Ventures
+28,2025-07-24,110,Smartphone Stand,19.99,4,79.96,10,Prime Wholesale
+29,2025-09-18,106,Noise Cancelling Headphones,199.99,2,399.98,3,BluePeak Solutions
+30,2025-02-26,108,Portable SSD 1TB,129.99,1,129.99,1,TechNova LLC
+31,2025-11-02,103,USB-C Hub,45.0,2,90.0,7,Alpha Systems
+32,2025-11-02,102,Mechanical Keyboard,89.5,4,358.0,7,Alpha Systems
+33,2025-10-11,108,Portable SSD 1TB,129.99,5,649.95,5,Vertex Industries
+34,2025-05-17,101,Wireless Mouse,25.99,1,25.99,9,Skyline Ventures
+35,2025-08-11,106,Noise Cancelling Headphones,199.99,1,199.99,5,Vertex Industries
+36,2025-05-15,103,USB-C Hub,45.0,4,180.0,1,TechNova LLC
+37,2025-02-24,109,Gaming Chair,299.99,2,599.98,9,Skyline Ventures
+38,2025-04-12,105,Laptop Stand,39.99,5,199.95,10,Prime Wholesale
+39,2025-10-04,103,USB-C Hub,45.0,3,135.0,3,BluePeak Solutions
+40,2025-06-15,109,Gaming Chair,299.99,1,299.99,10,Prime Wholesale
+41,2025-07-05,108,Portable SSD 1TB,129.99,1,129.99,2,InnovaCorp
+42,2025-05-04,105,Laptop Stand,39.99,2,79.98,1,TechNova LLC
+43,2025-09-06,110,Smartphone Stand,19.99,1,19.99,2,InnovaCorp
+44,2025-03-07,102,Mechanical Keyboard,89.5,5,447.5,3,BluePeak Solutions
+45,2025-05-16,108,Portable SSD 1TB,129.99,5,649.95,3,BluePeak Solutions
+46,2025-04-19,109,Gaming Chair,299.99,5,1499.95,7,Alpha Systems
+47,2025-07-24,109,Gaming Chair,299.99,2,599.98,5,Vertex Industries
+48,2025-08-20,106,Noise Cancelling Headphones,199.99,4,799.96,9,Skyline Ventures
+49,2025-02-02,102,Mechanical Keyboard,89.5,2,179.0,4,Quantum Retailers
+50,2025-10-11,106,Noise Cancelling Headphones,199.99,1,199.99,10,Prime Wholesale
+51,2025-01-04,104,27-inch Monitor,229.99,5,1149.95,4,Quantum Retailers
+52,2025-02-04,102,Mechanical Keyboard,89.5,1,89.5,4,Quantum Retailers
+53,2025-09-21,101,Wireless Mouse,25.99,3,77.97,2,InnovaCorp
+54,2025-04-20,104,27-inch Monitor,229.99,3,689.97,8,OmniMarket Co
+55,2025-10-23,109,Gaming Chair,299.99,2,599.98,10,Prime Wholesale
+56,2025-07-28,108,Portable SSD 1TB,129.99,2,259.98,8,OmniMarket Co
+57,2025-12-04,104,27-inch Monitor,229.99,1,229.99,2,InnovaCorp
+58,2025-07-30,107,Webcam HD,79.99,3,239.97,7,Alpha Systems
+59,2025-02-01,108,Portable SSD 1TB,129.99,1,129.99,2,InnovaCorp
+60,2025-05-08,107,Webcam HD,79.99,3,239.97,2,InnovaCorp
+61,2025-08-18,104,27-inch Monitor,229.99,2,459.98,9,Skyline Ventures
+62,2025-05-23,103,USB-C Hub,45.0,4,180.0,3,BluePeak Solutions
+63,2025-08-15,108,Portable SSD 1TB,129.99,2,259.98,2,InnovaCorp
+64,2025-11-30,109,Gaming Chair,299.99,1,299.99,1,TechNova LLC
+65,2025-05-02,109,Gaming Chair,299.99,1,299.99,2,InnovaCorp
+66,2025-09-04,103,USB-C Hub,45.0,4,180.0,8,OmniMarket Co
+67,2025-03-26,104,27-inch Monitor,229.99,4,919.96,1,TechNova LLC
+68,2025-05-16,107,Webcam HD,79.99,1,79.99,7,Alpha Systems
+69,2025-12-23,108,Portable SSD 1TB,129.99,3,389.97,7,Alpha Systems
+70,2025-04-08,109,Gaming Chair,299.99,4,1199.96,3,BluePeak Solutions
+71,2025-10-24,105,Laptop Stand,39.99,2,79.98,1,TechNova LLC
+72,2025-01-30,109,Gaming Chair,299.99,1,299.99,6,NextGen Traders
+73,2025-09-15,101,Wireless Mouse,25.99,5,129.95,8,OmniMarket Co
+74,2025-09-18,109,Gaming Chair,299.99,2,599.98,1,TechNova LLC
+75,2025-11-01,102,Mechanical Keyboard,89.5,2,179.0,2,InnovaCorp
+76,2025-03-03,102,Mechanical Keyboard,89.5,2,179.0,7,Alpha Systems
+77,2025-11-01,110,Smartphone Stand,19.99,2,39.98,10,Prime Wholesale
+78,2025-08-03,101,Wireless Mouse,25.99,5,129.95,2,InnovaCorp
+79,2025-06-11,110,Smartphone Stand,19.99,5,99.95,9,Skyline Ventures
+80,2025-05-03,105,Laptop Stand,39.99,2,79.98,6,NextGen Traders
+81,2025-12-10,105,Laptop Stand,39.99,4,159.96,3,BluePeak Solutions
+82,2025-02-07,105,Laptop Stand,39.99,4,159.96,6,NextGen Traders
+83,2025-10-16,101,Wireless Mouse,25.99,4,103.96,10,Prime Wholesale
+84,2025-04-20,102,Mechanical Keyboard,89.5,1,89.5,9,Skyline Ventures
+85,2025-06-28,109,Gaming Chair,299.99,3,899.97,3,BluePeak Solutions
+86,2025-05-26,102,Mechanical Keyboard,89.5,2,179.0,6,NextGen Traders
+87,2025-12-27,103,USB-C Hub,45.0,4,180.0,9,Skyline Ventures
+88,2025-01-05,105,Laptop Stand,39.99,5,199.95,9,Skyline Ventures
+89,2025-03-10,109,Gaming Chair,299.99,3,899.97,2,InnovaCorp
+90,2025-10-11,105,Laptop Stand,39.99,1,39.99,2,InnovaCorp
+91,2025-11-06,103,USB-C Hub,45.0,3,135.0,5,Vertex Industries
+92,2025-12-18,104,27-inch Monitor,229.99,3,689.97,4,Quantum Retailers
+93,2025-05-09,105,Laptop Stand,39.99,5,199.95,8,OmniMarket Co
+94,2025-05-22,101,Wireless Mouse,25.99,1,25.99,7,Alpha Systems
+95,2025-03-08,101,Wireless Mouse,25.99,1,25.99,6,NextGen Traders
+96,2025-10-10,105,Laptop Stand,39.99,2,79.98,8,OmniMarket Co
+97,2025-02-27,107,Webcam HD,79.99,5,399.95,1,TechNova LLC
+98,2025-01-19,102,Mechanical Keyboard,89.5,2,179.0,9,Skyline Ventures
+99,2025-03-17,106,Noise Cancelling Headphones,199.99,5,999.95,9,Skyline Ventures
+100,2025-06-07,107,Webcam HD,79.99,2,159.98,1,TechNova LLC
